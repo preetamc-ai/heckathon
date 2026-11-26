@@ -1,0 +1,20 @@
+# OnboardMate backend - Python 3.14+
+fastapi>=0.165
+uvicorn[standard]>=0.54
+pydantic>=2.14
+pydantic-settings>=2.16
+sqlalchemy>=2.1
+httpx>=0.28
+langchain-core>=1.8
+langchain-ollama>=1.2
+langchain-text-splitters>=1.2
+langgraph>=1.2
+langgraph-checkpoint-sqlite>=3.1
+aiosqlite>=0.22
+langfuse>=5.2
+faiss-cpu>=1.16
+numpy>=2.5
+
+# tests
+pytest>=9.2
+pytest-asyncio>=1.5
